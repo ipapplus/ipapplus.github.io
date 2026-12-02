@@ -2662,5 +2662,23 @@
       "name" : "ReProvision Reborn… Again",
       "package" : "com.yourepo.b4db1r3r3p0.reprovisionrebornagain",
       "version" : "0.8.4-rootless.31"
+   },
+   {
+      "addedAt" : "2026-12-02T04:37:36Z",
+      "name" : "Watusi for WhatsApp",
+      "package" : "com.fouadraheb.watusi",
+      "version" : "1.1"
+   },
+   {
+      "addedAt" : "2026-12-02T04:37:36Z",
+      "name" : "WAImmortal Lite",
+      "package" : "com.turkbro.waimmortal.lite",
+      "version" : "1.2.4"
+   },
+   {
+      "addedAt" : "2026-12-02T04:37:36Z",
+      "name" : "WAImmortal",
+      "package" : "com.turkbro.waimmortal",
+      "version" : "1.2.4"
    }
 ]

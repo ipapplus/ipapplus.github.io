@@ -4101,6 +4101,28 @@ SileoDepiction: https://fouadraheb.com/apt/sileo/com.fouadraheb.watusi
 Author: Fouad Raheb <support@fouadraheb.com>
 Icon: file:///Library/Application Support/Watusi/Resources.bundle/Settings.bundle/WatusiSettingsLogo@3x.png
 
+Package: com.fouadraheb.watusi
+Architecture: iphoneos-arm64e
+Version: 1.1
+Section: Tweaks
+Maintainer: Fouad Raheb <support@fouadraheb.com>
+Installed-Size: 25932
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.1), mobilesubstrate (>= 0.9.5000)
+Conflicts: com.fouadraheb.watusi3, com.f0u4d.watusi, com.f0u4d.stalky, com.f0u4d.onlinenotify, com.fouadraheb.contactsync, org.thebigboss.watusi
+Filename: ./debs/com.fouadraheb.watusi_1.1_iphoneos-arm64e.deb
+Size: 6744844
+MD5sum: 97addc0a0aec735f67937c23f2871f41
+SHA1: 70bb704b6ea4f6fe5fc62dd59b7fc5cb00804083
+SHA256: b1ccdf814f3e33e9ffab4d895d63f40f74e14dcd1577ff899a5aa34fbdbdde68
+SHA512: 40eaf9d4f22e275f0c2ec2ee2f83d88db85c6176a1025de70cd08718d98c835a521266ece1e4a1e85c6bccfeedea96916d0987ef999b3957c03d7d4c0df5c145
+Description: The all-in-one tweak for WhatsApp Messenger
+Name: Watusi for WhatsApp
+Depiction: https://apt.fouadraheb.com/package/com.fouadraheb.watusi
+SileoDepiction: https://fouadraheb.com/apt/sileo/com.fouadraheb.watusi
+Author: Fouad Raheb <support@fouadraheb.com>
+Icon: file:///Library/Application Support/Watusi/Resources.bundle/Settings.bundle/WatusiSettingsLogo@3x.png
+
 Package: com.foxfort.foxforttools
 Architecture: iphoneos-arm64e
 Version: 1.4.13
@@ -9422,6 +9444,84 @@ Description: Allows Wifi to stay connected when the device is locked.
 Name: iNoSleep
 Author: Tony Kraft <iostonykraft@gmail.com>
 Depiction: http://iostonykraft.github.io/depictions/com.tonykraft.inosleep.html
+
+Package: com.turkbro.waimmortal.lite
+Architecture: iphoneos-arm64
+Version: 1.2.4
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 220
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal
+Replaces: com.turkbro.waimmortal
+Filename: ./debs/com.turkbro.waimmortal.lite_1.2.4_iphoneos-arm64.deb
+Size: 17730
+MD5sum: 147cdc2403ec25364e31355faa9eb849
+SHA1: d66a2871b2faa1ef2ed03177bc3087a739e7ac9f
+SHA256: 62012c0c1cc3516aa4d433fa877122b2d0995f7928c6d5607fa1ee71a37f58c3
+SHA512: 0788c691a31f5da7962616d2022d91357d013f2dc58e7f2f1c992f59896a0dcb70c0ff863fb5c5a94b652114435393094f1be8c3be9a3ae024e95c13d09f070c
+Description: Lightweight bypass for WhatsApp iOS version deprecation, security build blocks, expiry & OS update warnings on rootless jailbreaks (iOS 15-18)
+Name: WAImmortal Lite
+Author: turkbro
+
+Package: com.turkbro.waimmortal.lite
+Architecture: iphoneos-arm64e
+Version: 1.2.4
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 220
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal
+Replaces: com.turkbro.waimmortal
+Filename: ./debs/com.turkbro.waimmortal.lite_1.2.4_iphoneos-arm64e.deb
+Size: 23546
+MD5sum: 87cab5083272eecbd41b9612e9f388e4
+SHA1: fa67bee88bf68e114844547deb1636b105e6dbb2
+SHA256: 7dfee986c287d3004b4526df39e768f9146162a8c27d488a832176137c48372c
+SHA512: 1fc73d37a76eeb336b022602cee4748bd6135c817dafaeedcba18a564b68c73d4445d43714ebcc7b18348ebb9ca482f12c119acdea5b62971c4fb4696d8302ed
+Description: Lightweight bypass for WhatsApp iOS version deprecation, security build blocks, expiry & OS update warnings on rootless jailbreaks (iOS 15-18)
+Name: WAImmortal Lite
+Author: turkbro
+
+Package: com.turkbro.waimmortal
+Architecture: iphoneos-arm64
+Version: 1.2.4
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 356
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal.lite
+Replaces: com.turkbro.waimmortal.lite
+Filename: ./debs/com.turkbro.waimmortal_1.2.4_iphoneos-arm64.deb
+Size: 56410
+MD5sum: 35a1ea2ccad3cd633cbbde36f604b439
+SHA1: 709dae7f99fe86a51aca746e67fd3012f75174b8
+SHA256: 1238bf6860ab9950e5e2d8427ae27bfc450d9ecdf059a2e2c762072380e0c1f0
+SHA512: e8f6bb78a8c6f1029e6ebc3f3e64f7e9857a60d8b3d53b5cd7a38182b380a06cad27b5c0ea299e7091efac5af5a645f29e9453ddb5011637e772d6c106a9eeac
+Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootless jailbreaks (iOS 15-18)
+Name: WAImmortal
+Author: turkbro
+
+Package: com.turkbro.waimmortal
+Architecture: iphoneos-arm64e
+Version: 1.2.4
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 356
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal.lite
+Replaces: com.turkbro.waimmortal.lite
+Filename: ./debs/com.turkbro.waimmortal_1.2.4_iphoneos-arm64e.deb
+Size: 76794
+MD5sum: 0e80a511dc24e0c9f2bfa5ff748a40fe
+SHA1: b9e951618511db274500439aae30584e48e47dca
+SHA256: 84942be2b2ea077d029ab25fa0ca43c7bda56c65339279a1c3580b6eba23ecd3
+SHA512: 2c112739725433a824b5011a5e88cbb1f5c0dc59acea90d85de2467cf1235ddb594855118b6992efcf5e8d52a832b0766139eae691afe88e1250a22da6a34955
+Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootless jailbreaks (iOS 15-18)
+Name: WAImmortal
+Author: turkbro
 
 Package: com.tushaoye.supportunsupportedaccessories8
 Architecture: iphoneos-arm
