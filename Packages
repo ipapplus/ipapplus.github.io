@@ -7413,6 +7413,60 @@ Description: A tweak which brings back the old Twitter experience, with the feat
 Name: NeoFreeBird
 Author: NeoFreeBird
 
+Package: com.nfb.tweak
+Architecture: iphoneos-arm
+Version: 7.4.0
+Section: Tweaks
+Maintainer: NeoFreeBird
+Installed-Size: 16764
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: ./debs/com.nfb.tweak_7.4.0_iphoneos-arm.deb
+Size: 5128350
+MD5sum: adf4194639474860f2a2518fbab2ce34
+SHA1: c29a42a728a7586a0046b6deda4b45cf2dfbf5d4
+SHA256: 2019b617984c55db391b4f0131a1dd6fc66f8b9cf7929a4f0f220bfe638f33d3
+SHA512: 9ca3d6498b43ed0b768ab49d16780e46699cb89030805ea248bcb10756276dc0cc5606e38cbb4835f7ecafe1fd667bc360bb298888da2d9d16b57d67d0a7e0df
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Name: NeoFreeBird
+Author: NeoFreeBird
+
+Package: com.nfb.tweak
+Architecture: iphoneos-arm64
+Version: 7.4.0
+Section: Tweaks
+Maintainer: NeoFreeBird
+Installed-Size: 17532
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: ./debs/com.nfb.tweak_7.4.0_iphoneos-arm64.deb
+Size: 5128502
+MD5sum: 66f9f7e7011fd5a22572de5e75354bf6
+SHA1: 5ffb8f4eb8c73954422d6c084afd8656d8536d69
+SHA256: 2bdcdbabb1a486cb2b4335ecb22d9c1f91107fc435c37bc4841596aa8dfeb97a
+SHA512: a626cb90bbaa7fe57199cba8ffe938ef64cad70e9403d4404f7da1102bfa8c8c0bce7e6cdcaf178e360a23d08f679716403211c1f04eb25d412a30a13f8f891b
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Name: NeoFreeBird
+Author: NeoFreeBird
+
+Package: com.nfb.tweak
+Architecture: iphoneos-arm64e
+Version: 7.4.0
+Section: Tweaks
+Maintainer: NeoFreeBird
+Installed-Size: 17468
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: ./debs/com.nfb.tweak_7.4.0_iphoneos-arm64e.deb
+Size: 5128912
+MD5sum: d24a62fb4fd843056efbd1a133bd1023
+SHA1: 00f249255341e01c21539c0a23e5fc392044d6e1
+SHA256: d8316bfb810d6426267edcc5974ca5cadaf9b46f6764478622d3323dda2c6501
+SHA512: f68c758d15cd8ffd82b0274ce608bc6d1adf094c9b916e20faccdb2c4de70f195afa350558f3c584f3060eafcc8beda7631d0f98ea6f6568209b70c48030aafb
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Name: NeoFreeBird
+Author: NeoFreeBird
+
 Package: com.nguyenasang.snmessenger
 Architecture: iphoneos-arm
 Version: 2.0.0
@@ -8497,6 +8551,26 @@ MD5sum: 2aa7b4019445708e6fdaa6f1ee6f4a66
 SHA1: 513bdf4b3d83baa07b73131dd0d7877b99beb943
 SHA256: b8f075e1844709845962900b22fe71136a66369a2c35bb1201087f2fd9476b7d
 SHA512: 971b2e4fdfeab9727964152b0830cc43de889273c96f6107d3744cb118ef058966ac567b4f9a73a73d45de232deb4a04f89e57d080a1f191394ba1c8604f84c8
+Description: Configuare RootHide's Features
+Name: RootHide Manager
+Author: roothide
+Icon:
+Depiction: https://github.com/roothide/RootHideManagerApp
+Support: https://github.com/roothide/RootHideManagerApp
+
+Package: com.roothide.manager
+Architecture: iphoneos-arm64e
+Version: 1.4.1
+Section: System
+Maintainer: roothide
+Installed-Size: 952
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.roothide.manager_1.4.1_iphoneos-arm64e.deb
+Size: 743278
+MD5sum: 2ac1976fc318dbc64afa8ea178ec266a
+SHA1: dabb8fd868af2b1b2a1ebc404fd86a9340c1dad1
+SHA256: 894b113cdd48c1cef480ce208e9825aa0b58b3165537141ce609d8cf06af3045
+SHA512: dcbe6afff1f107d403e5f9f522ae30f93788c20d5dc5724493c1859834fec6cd98415163227ed0f2dc537b890b7dcd5a508989d362babf8535e1e34074ae3e9d
 Description: Configuare RootHide's Features
 Name: RootHide Manager
 Author: roothide

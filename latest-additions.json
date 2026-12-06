@@ -2680,5 +2680,17 @@
       "name" : "WAImmortal",
       "package" : "com.turkbro.waimmortal",
       "version" : "1.2.4"
+   },
+   {
+      "addedAt" : "2026-12-06T05:45:42Z",
+      "name" : "NeoFreeBird",
+      "package" : "com.nfb.tweak",
+      "version" : "7.4.0"
+   },
+   {
+      "addedAt" : "2026-12-06T05:45:42Z",
+      "name" : "RootHide Manager",
+      "package" : "com.roothide.manager",
+      "version" : "1.4.1"
    }
 ]
