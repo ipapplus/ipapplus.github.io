@@ -10069,6 +10069,56 @@ Name: ReProvision Reborn… Again
 Author: Soh Satoh, Matt Clarke
 Icon: file:///Applications/ReProvision.app/AppIcon60x60@2x.png
 
+Package: com.yourepo.b4db1r3r3p0.reprovisionrebornagain
+Architecture: iphoneos-arm64
+Version: 0.8.5
+Priority: optional
+Section: Utilities
+Maintainer: Soh Satoh, b4db1r3
+Provides: jp.soh.reprovision
+Depends: firmware (>= 15.0), uikittools
+Conflicts: jp.soh.reprovision, com.matchstic.reprovision
+Replaces: jp.soh.reprovision
+Filename: ./debs/com.yourepo.b4db1r3r3p0.reprovisionrebornagain_0.8.5_iphoneos-arm64.deb
+Size: 14775144
+MD5sum: 1147e3315fe87def91ed16aa5bed919c
+SHA1: aeebe1aab410734d9376410e96b9108840ee292e
+SHA256: a7c25adb62b04c03b793a7d649ef1fb3dc93cf0199a236619722dce077d626fa
+SHA512: eb5b22c7b40a15bfe1fc48d0ba5b219794feda2ddb5f8880258e78e618671e306e206bfe2af982016fde8cd745c2bfd72aabf326ab61d96485876d02231072ad
+Homepage: https://github.com/bb91z/ReProvision-Reborn-Again
+Description: Re-sign applications directly on your rootless jailbroken device
+ This community-maintained build restores Apple account authentication,
+ trusted-device two-factor authentication, background signing, and modern
+ provisioning-profile handling for iOS 15 and newer.
+Name: ReProvision Reborn… Again
+Author: Soh Satoh, Matt Clarke
+Icon: file:///var/jb/Applications/ReProvision.app/AppIcon60x60@2x.png
+
+Package: com.yourepo.b4db1r3r3p0.reprovisionrebornagain
+Architecture: iphoneos-arm64e
+Version: 0.8.5
+Priority: optional
+Section: Utilities
+Maintainer: Soh Satoh, b4db1r3
+Provides: jp.soh.reprovision
+Depends: firmware (>= 15.0), uikittools
+Conflicts: jp.soh.reprovision, com.matchstic.reprovision
+Replaces: jp.soh.reprovision
+Filename: ./debs/com.yourepo.b4db1r3r3p0.reprovisionrebornagain_0.8.5_iphoneos-arm64e.deb
+Size: 14775134
+MD5sum: b1f421fb9516d7452a9a187a9b0541e8
+SHA1: f528adc79489533d4b611df5c75687d6e3ef451e
+SHA256: 0aecfb8e07d4b9d7d694534c2712489576babf1b6d48535394f37bede504ce91
+SHA512: e85a27646ef891dc979dca8264004c45eae3fb17856ac4a1120eb3cf4a3f4ceed33ae3c794d0a73bdb97f5471ecbc15222806d74ebe147bfe4574f9222b122b0
+Homepage: https://github.com/bb91z/ReProvision-Reborn-Again
+Description: Re-sign applications directly on your roothide jailbroken device
+ This community-maintained build restores Apple account authentication,
+ trusted-device two-factor authentication, background signing, and modern
+ provisioning-profile handling for iOS 15 and newer.
+Name: ReProvision Reborn… Again
+Author: Soh Satoh, Matt Clarke
+Icon: file:///Applications/ReProvision.app/AppIcon60x60@2x.png
+
 Package: com.yourepo.cydiageek.twitterlabelback
 Architecture: iphoneos-arm64e
 Version: 1.0.0

@@ -2692,5 +2692,11 @@
       "name" : "RootHide Manager",
       "package" : "com.roothide.manager",
       "version" : "1.4.1"
+   },
+   {
+      "addedAt" : "2026-12-10T18:36:51Z",
+      "name" : "ReProvision Reborn… Again",
+      "package" : "com.yourepo.b4db1r3r3p0.reprovisionrebornagain",
+      "version" : "0.8.5"
    }
 ]
