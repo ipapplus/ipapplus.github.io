@@ -3933,6 +3933,28 @@ Depiction: https://apt.fouadraheb.com/package/com.fouadraheb.regram
 SileoDepiction: https://apt.fouadraheb.com/package/com.fouadraheb.regram
 Icon: file:///Library/Application Support/Regram/Resources.bundle/logo_filled@3x.png
 
+Package: com.fouadraheb.regram
+Architecture: iphoneos-arm64e
+Version: 7.4
+Section: Tweaks
+Maintainer: Fouad Raheb <support@fouadraheb.com>
+Installed-Size: 64100
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0), mobilesubstrate (>= 0.9.5000)
+Conflicts: com.b4db1r3.cleancopy
+Filename: ./debs/com.fouadraheb.regram_7.4_iphoneos-arm64e.deb
+Size: 21102276
+MD5sum: 6fc1008d9fd3c63ad93fdce743b2b6ef
+SHA1: 033c0723ab5fb37a04990fa60535de8babb072dd
+SHA256: a61bad8dc463ca7b8e549615879476959470ad216e6a97edf69ba8caee74f279
+SHA512: 1a64e5115a3036386888d470717a7afb8ef8343d94cff542d332b11fb2ad35e6de1d4aabffd3f12281870809d6a70f4d4969315379ae24a4943c987dbf062380
+Description: The all-in-one tweak for Instagram
+Name: Regram for Instagram
+Author: Fouad Raheb <support@fouadraheb.com>
+Depiction: https://apt.fouadraheb.com/package/com.fouadraheb.regram
+SileoDepiction: https://apt.fouadraheb.com/package/com.fouadraheb.regram
+Icon: file:///Library/Application Support/Regram/Resources.bundle/logo_filled@3x.png
+
 Package: com.fouadraheb.watusi3
 Architecture: iphoneos-arm64
 Version: 1.2.90
