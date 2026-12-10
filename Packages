@@ -4123,6 +4123,28 @@ SileoDepiction: https://fouadraheb.com/apt/sileo/com.fouadraheb.watusi
 Author: Fouad Raheb <support@fouadraheb.com>
 Icon: file:///Library/Application Support/Watusi/Resources.bundle/Settings.bundle/WatusiSettingsLogo@3x.png
 
+Package: com.fouadraheb.watusi
+Architecture: iphoneos-arm64e
+Version: 1.2
+Section: Tweaks
+Maintainer: Fouad Raheb <support@fouadraheb.com>
+Installed-Size: 26612
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.1), mobilesubstrate (>= 0.9.5000)
+Conflicts: com.fouadraheb.watusi3, com.f0u4d.watusi, com.f0u4d.stalky, com.f0u4d.onlinenotify, com.fouadraheb.contactsync, org.thebigboss.watusi
+Filename: ./debs/com.fouadraheb.watusi_1.2_iphoneos-arm64e.deb
+Size: 6879632
+MD5sum: 20dcb1f9c24427c4d7e395a00c244fc0
+SHA1: b05192462430eebdef1b81555d005c3e1cb7380f
+SHA256: 451773dbf5c8f812df057ba226562bd511e4f8644ac5f3b533c3291eff3569bd
+SHA512: ef86e9b512880c8e751ead231fd6ed0806b450260ba4f83987bfe4e12b058c5818879e09dbd9f899e5680b5dcdf7ba0090a7eafe4e89bf82b819e82b18a41ca7
+Description: The all-in-one tweak for WhatsApp Messenger
+Name: Watusi for WhatsApp
+Depiction: https://apt.fouadraheb.com/package/com.fouadraheb.watusi
+SileoDepiction: https://fouadraheb.com/apt/sileo/com.fouadraheb.watusi
+Author: Fouad Raheb <support@fouadraheb.com>
+Icon: file:///Library/Application Support/Watusi/Resources.bundle/Settings.bundle/WatusiSettingsLogo@3x.png
+
 Package: com.foxfort.foxforttools
 Architecture: iphoneos-arm64e
 Version: 1.4.13

@@ -2698,5 +2698,11 @@
       "name" : "ReProvision Reborn… Again",
       "package" : "com.yourepo.b4db1r3r3p0.reprovisionrebornagain",
       "version" : "0.8.5"
+   },
+   {
+      "addedAt" : "2026-12-10T18:46:44Z",
+      "name" : "Watusi for WhatsApp",
+      "package" : "com.fouadraheb.watusi",
+      "version" : "1.2"
    }
 ]
