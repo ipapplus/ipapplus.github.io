@@ -2716,5 +2716,11 @@
       "name" : "Regram for Instagram",
       "package" : "com.fouadraheb.regram",
       "version" : "7.4"
+   },
+   {
+      "addedAt" : "2026-12-21T00:25:16Z",
+      "name" : "Watusi for WhatsApp",
+      "package" : "com.fouadraheb.watusi",
+      "version" : "2.0"
    }
 ]
