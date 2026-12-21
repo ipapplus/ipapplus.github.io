@@ -7609,6 +7609,43 @@ Description: A tweak which brings back the old Twitter experience, with the feat
 Name: NeoFreeBird
 Author: NeoFreeBird
 
+Package: com.nfb.tweak
+Architecture: iphoneos-arm64
+Version: 7.5.0-1+debug
+Section: Tweaks
+Maintainer: NeoFreeBird
+Installed-Size: 14632
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: ./debs/com.nfb.tweak_7.5.0-1+debug_iphoneos-arm64.deb
+Size: 4957556
+MD5sum: 24d8df7731cb2319e5026901197ac39b
+SHA1: 393ab3d96d2418b1aa9f9f2a0d96af978f95adbe
+SHA256: 25ac60fd046c72b5e38abc411bd302ef294a45c9083afd5bc3c98b447de22b40
+SHA512: f77344077c505e65d8d4cd785ac89f5711d92e0ed66d1c2cf0c28d7e944a2d4f75869517772116bb0ac751772cf0aa5c6d2d708322788dc9adcfd891e9c4b795
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Name: NeoFreeBird
+Author: NeoFreeBird
+
+Package: com.nfb.tweak
+Architecture: iphoneos-arm64e
+Version: 7.5.0-1+debug
+Section: Tweaks
+Maintainer: NeoFreeBird
+Installed-Size: 14632
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: ./debs/com.nfb.tweak_7.5.0-1+debug_iphoneos-arm64e.deb
+Size: 4473248
+MD5sum: b6f326b86f33a314553ca914ff5f1a51
+SHA1: e1e3c1871a78370c01c26d4d69e4dc5bb8771c8a
+SHA256: c38e7a5628463c815d12daa7011f0d32ad4338f7845b6b231e3d23b8b584bce8
+SHA512: e91cba45601b737a89418a20b15114917432e960f798b477b12ea3770dbc252dab4ef15a3310facf100ee7db2ee3c7dd7c77702046e35d83df05e87192a825fd
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Name: NeoFreeBird
+Author: NeoFreeBird
+
 Package: com.nguyenasang.snmessenger
 Architecture: iphoneos-arm
 Version: 2.0.0

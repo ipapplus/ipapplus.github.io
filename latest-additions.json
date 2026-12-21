@@ -2728,5 +2728,11 @@
       "name" : "TwitchAdBlock",
       "package" : "com.level3tjg.twitchadblock",
       "version" : "0.1.38"
+   },
+   {
+      "addedAt" : "2026-12-21T01:42:45Z",
+      "name" : "NeoFreeBird",
+      "package" : "com.nfb.tweak",
+      "version" : "7.5.0-1+debug"
    }
 ]
