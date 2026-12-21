@@ -94,6 +94,13 @@ LC_ALL=C perl ./record-additions.pl "$index"
 chmod 644 "$index"
 mv "$index" "$PACKAGES_FILE"
 
+rm -f "${PACKAGES_FILE}.bz2" "${PACKAGES_FILE}.gz" "${PACKAGES_FILE}.xz" "${PACKAGES_FILE}.zst"
+
+command -v bzip2 >/dev/null 2>&1 && bzip2 -9k "$PACKAGES_FILE"
+command -v gzip >/dev/null 2>&1 && gzip -9k "$PACKAGES_FILE"
+command -v xz >/dev/null 2>&1 && xz -9k "$PACKAGES_FILE"
+command -v zstd >/dev/null 2>&1 && zstd -q -19 -k "$PACKAGES_FILE"
+
 trap - EXIT HUP INT TERM
 
 git add --all
