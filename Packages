@@ -5690,6 +5690,61 @@ Depiction: https://level3tjg.me/repo/depictions/?p=com.level3tjg.betterccbrightn
 Author: level3tjg
 
 Package: com.level3tjg.twitchadblock
+Architecture: iphoneos-arm
+Version: 0.1.38
+Section: Tweaks
+Maintainer: gunnerkidBT
+Installed-Size: 1236
+Depends: mobilesubstrate
+Filename: ./debs/com.level3tjg.twitchadblock_0.1.38_iphoneos-arm.deb
+Size: 377594
+MD5sum: ebd19c28bb7bc0f0870b0b1cb569945f
+SHA1: 354ec228b65e15b71eda830958c41d3889281afc
+SHA256: b961e4631330d14319e4941241c1b9981b08eb4d421a5214bf991b3da5940164
+SHA512: 2977a50b06e1fdc380ef5e60dc95611cbfa129068f53ee6549712d5410fe820ac4bfb022b3d21f2cb9c49c06028fee78262edc474e926ca799c5e6db600f572c
+Homepage: https://github.com/gunnerkidBT/TwitchAdBlock
+Description: Block Twitch video ads and add 7TV, BTTV and FFZ emotes. Built for Twitch 32.5; older versions are untested.
+Name: TwitchAdBlock
+Author: gunnerkidBT, based on the original by level3tjg
+
+Package: com.level3tjg.twitchadblock
+Architecture: iphoneos-arm64
+Version: 0.1.38
+Section: Tweaks
+Maintainer: gunnerkidBT
+Installed-Size: 1236
+Depends: mobilesubstrate
+Filename: ./debs/com.level3tjg.twitchadblock_0.1.38_iphoneos-arm64.deb
+Size: 376894
+MD5sum: 840f8648ac03d02145edb4e882e10edf
+SHA1: 8d126b2c9249f2d38222b614810942da9d8228e9
+SHA256: d4217c4d00fd41f39705f0628329cb5f58234b2938818dc39e57ac89e39e372d
+SHA512: 045de478426338fcfd0f7dcf65a63018fda50143450ac0ab339c5f794205deefcb955bc8618aa002ce5766571f471b4cfa1a7e5573fc9c08b020349702b7b0f4
+Homepage: https://github.com/gunnerkidBT/TwitchAdBlock
+Description: Block Twitch video ads and add 7TV, BTTV and FFZ emotes. Built for Twitch 32.5; older versions are untested.
+Name: TwitchAdBlock
+Author: gunnerkidBT, based on the original by level3tjg
+
+Package: com.level3tjg.twitchadblock
+Architecture: iphoneos-arm64e
+Version: 0.1.38
+Section: Tweaks
+Maintainer: gunnerkidBT
+Installed-Size: 1236
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: ./debs/com.level3tjg.twitchadblock_0.1.38_iphoneos-arm64e.deb
+Size: 513518
+MD5sum: 80b0c90530274d6ad6459ced04bb7634
+SHA1: 1b45c69d089f4893b54810ac11295f58897f3848
+SHA256: c5aeadd6da17235162931761655fc32f7f230901ecb801fbcba154240cb71402
+SHA512: ff042d554c792d7cbe9f279b78a337dcf30caa6183c8e71037eaae66aafb3459887eb89c1108621f1e9b94b4777d1af7562253e23d5a5f420fd338db6ee4adb3
+Homepage: https://github.com/gunnerkidBT/TwitchAdBlock
+Description: Block Twitch video ads and add 7TV, BTTV and FFZ emotes. Built for Twitch 32.5; older versions are untested.
+Name: TwitchAdBlock
+Author: gunnerkidBT, based on the original by level3tjg
+
+Package: com.level3tjg.twitchadblock
 Architecture: iphoneos-arm64
 Version: 0.1.5
 Section: Tweaks
