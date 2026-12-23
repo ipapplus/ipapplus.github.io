@@ -10298,6 +10298,31 @@ Name: ReProvision Reborn… Again
 Author: Soh Satoh, Matt Clarke
 Icon: file:///Applications/ReProvision.app/AppIcon60x60@2x.png
 
+Package: com.yourepo.b4db1r3r3p0.reprovisionrebornagain
+Architecture: iphoneos-arm64e
+Version: 0.8.6
+Section: Utilities
+Maintainer: Soh Satoh, b4db1r3
+Provides: jp.soh.reprovision
+Depends: uikittools, firmware (>= 15.0)
+Conflicts: jp.soh.reprovision, com.matchstic.reprovision
+Replaces: jp.soh.reprovision
+Filename: ./debs/com.yourepo.b4db1r3r3p0.reprovisionrebornagain_0.8.6_iphoneos-arm64e.deb
+Size: 14780370
+MD5sum: 85e0db04662ee4d73eb36b1a0cce3534
+SHA1: 6ceb942700b63d1aa768460c466787f5cf38c70a
+SHA256: 4369746668712afa27ad2e0f5146caa7b3e7cea9dede04914fa49832be1f4774
+SHA512: 0f446c6d427f6ee37010f3a0778f38245325808fbc37ddf032886f1d1160823401b87f2255d91444704f3cf28056ec4da4278e038f30d645fd7d4b925a42ea04
+Homepage: https://github.com/qnblackcat/ReProvision-Reborn-Again
+Description: Re-sign applications on your device.
+Name: ReProvision Reborn… Again
+Depiction: https://qnblackcat.github.io/repo/depiction/web/com.yourepo.b4db1r3r3p0.reprovisionrebornagain_iphoneos-arm64e.html
+SileoDepiction: https://qnblackcat.github.io/repo/depiction/native/com.yourepo.b4db1r3r3p0.reprovisionrebornagain_iphoneos-arm64e.json
+ModernDepiction: https://qnblackcat.github.io/repo/depiction/native/com.yourepo.b4db1r3r3p0.reprovisionrebornagain_iphoneos-arm64e.json
+Icon: https://qnblackcat.github.io/repo/assets/com.yourepo.b4db1r3r3p0.reprovisionrebornagain_iphoneos-arm64e/icon.png
+Tags: compatible_min::ios15.0
+Author: Soh Satoh, Matt Clarke
+
 Package: com.yourepo.cydiageek.preferenceloaderfix
 Architecture: iphoneos-arm64e
 Version: 1.0.0

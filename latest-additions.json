@@ -2740,5 +2740,11 @@
       "name" : "PreferenceLoaderFix",
       "package" : "com.yourepo.cydiageek.preferenceloaderfix",
       "version" : "1.0.0"
+   },
+   {
+      "addedAt" : "2026-12-23T07:31:44Z",
+      "name" : "ReProvision Reborn… Again",
+      "package" : "com.yourepo.b4db1r3r3p0.reprovisionrebornagain",
+      "version" : "0.8.6"
    }
 ]
