@@ -10298,6 +10298,23 @@ Name: ReProvision Reborn… Again
 Author: Soh Satoh, Matt Clarke
 Icon: file:///Applications/ReProvision.app/AppIcon60x60@2x.png
 
+Package: com.yourepo.cydiageek.preferenceloaderfix
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: CydiaGeek <lucaluca86@aol.com>
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 18.0)
+Filename: ./debs/com.yourepo.cydiageek.preferenceloaderfix_1.0.0_iphoneos-arm64e.deb
+Size: 11592
+MD5sum: d4aca6f04fb1b62fde81e4d92d9d6efd
+SHA1: 5a0e9905ce45f804cccc9c230cb54b685194d725
+SHA256: 75c7aa0d538301ef02e5c6b1ffd08ceeb13d6aa2ab825e7ffae4914afdb25b40
+SHA512: 69b52b9b8f9cfc5661324baf9242166461151736a7de8bf317257a6d9d2216cfbd1b5bca730ae8799a8a99967cc89f198ca32dd263c99eacbf8df6acaffd6c6b
+Description: Fixes the headphones page shown inside tweak settings on iOS 18+ (PreferenceLoader fork).
+Name: PreferenceLoaderFix
+Author: CydiaGeek <lucaluca86@aol.com>
+
 Package: com.yourepo.cydiageek.twitterlabelback
 Architecture: iphoneos-arm64e
 Version: 1.0.0
